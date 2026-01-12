@@ -6,7 +6,7 @@ A high-performance streaming Markdown parser that handles real-time text renderi
 ## Final Output
 
 <div align="center">
-  <img src="Demo OutPut.png" alt="Demo Output" width="800"/>
+  <img src="Demo Output.png" alt="Demo Output" width="800"/>
   <p><em>Demo Image of Task</em></p>
 </div>
 

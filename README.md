@@ -1,6 +1,14 @@
-# streaming-markdown-parser
+# Streaming-Markdown-Parser
 
-Please read this entire page.
+## Overview
+A high-performance streaming Markdown parser that handles real-time text rendering from AI assistants like ChatGPT, Claude, and Cursor. Built with TypeScript for parsing Markdown syntax on-the-fly with optimistic rendering.
+
+## Final Output
+
+<div align="center">
+  <img src="Demo OutPut.png" alt="Demo Output" width="800"/>
+  <p><em>Demo Image of Task</em></p>
+</div>
 
 ## Task
 Your task is to build a streaming Markdown parser. 

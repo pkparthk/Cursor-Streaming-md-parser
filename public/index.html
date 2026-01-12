@@ -1,0 +1,45 @@
+<html>
+  <head>
+    <title>Markdown Parser</title>
+    <style>
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Oxygen, Ubuntu, Cantarell, sans-serif;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        line-height: 1.6;
+        background-color: #ffffff;
+      }
+      #markdownContainer {
+        white-space: pre-wrap;
+        word-wrap: break-word;
+        margin: 20px 0;
+        min-height: 200px;
+        border: 1px solid #e0e0e0;
+        padding: 15px;
+        border-radius: 5px;
+        user-select: text;
+      }
+      #button {
+        padding: 10px 20px;
+        font-size: 16px;
+        background-color: #0066cc;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-bottom: 20px;
+      }
+      #button:hover {
+        background-color: #0052a3;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Streaming Markdown Parser</h1>
+    <button id="button" onclick="runStream()">▶ START STREAM</button>
+    <div id="markdownContainer"></div>
+    <script src="./MarkdownParser.js"></script>
+  </body>
+</html>
